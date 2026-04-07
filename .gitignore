@@ -1,0 +1,20 @@
+# --- Virtual Environment ---
+venv/
+env/
+ENV/
+
+# --- Python Bytecode/Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environment Variables (RAHASIA) ---
+.env
+
+# --- OS Specific (Sampah Windows/Mac) ---
+.DS_Store
+Thumbs.db
+
+# --- IDE Specific (Opsional) ---
+.vscode/
+.idea/
