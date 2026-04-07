@@ -7,8 +7,6 @@ from decouple import config # Untuk keamanan API Key
 print(mp)
 print(dir(mp))
 
-
-
 # --- KONFIGURASI TELEGRAM ---
 TOKEN = config('TELEGRAM_BOT_TOKEN')
 CHAT_ID = config('TELEGRAM_CHAT_ID')
