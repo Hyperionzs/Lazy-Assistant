@@ -1,5 +1,12 @@
 # Lazy Assistant: AI-Based Focus Monitor
 Proyek ini dibuat untuk mengatasi masalah distraksi saat bekerja di depan komputer, khususnya kecanduan cek HP (doomscrolling). Program menggunakan *Computer Vision* untuk memantau keberadaan ponsel di sekitar pengguna dan memberikan peringatan otomatis via Telegram jika durasi pemakaian HP melewati batas.
+## 📸 Preview
+Berikut adalah tampilan saat program mendeteksi penggunaan handphone dan mengirimkan notifikasi otomatis:
+
+| Deteksi Kamera | Notifikasi Telegram |
+|---|---|
+| ![Deteksi HP](img/preview.jpg) | ![Bot Telegram](img/telegram_bot.jpg) |
+
 ## 🛠 Fitur Utama
  * **Real-time Object Detection:** Menggunakan MediaPipe untuk mendeteksi gestur tangan dan posisi HP secara instan.
  * **Smart Timer:** Sistem hanya akan menghitung durasi jika HP terdeteksi terus-menerus (mencegah *false alarm* dari gerakan sekilas).
