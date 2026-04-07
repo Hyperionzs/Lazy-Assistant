@@ -14,7 +14,7 @@ Proyek ini dibuat untuk mengatasi masalah distraksi saat bekerja di depan komput
 ## 📦 Cara Instalasi
  1. **Clone Repositori ini:**
    ```bash
-   git clone https://github.com/username/lazy-assistant.git
+   git clone https://github.com/Hyperionzs/lazy-assistant.git
    cd lazy-assistant
    
    ```
