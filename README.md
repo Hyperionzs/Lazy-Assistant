@@ -6,7 +6,7 @@ Proyek ini dibuat untuk mengatasi masalah distraksi saat bekerja di depan komput
  * **Telegram Integration:** Notifikasi peringatan dikirim langsung ke perangkat seluler pengguna.
  * **Security First:** Menggunakan .env untuk manajemen API Key agar data sensitif tidak terekspos.
 ## 🚀 Teknologi yang Digunakan
- * **Python 3.x**
+ * **Python 3.11.7**
  * **OpenCV:** Manajemen *frame* webcam dan pemrosesan gambar.
  * **MediaPipe:** *Machine Learning framework* untuk deteksi landmark tangan.
  * **Requests:** Komunikasi dengan Telegram Bot API.
