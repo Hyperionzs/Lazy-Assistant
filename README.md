@@ -5,7 +5,7 @@ Berikut adalah tampilan saat program mendeteksi penggunaan handphone dan mengiri
 
 | Deteksi Kamera | Notifikasi Telegram |
 |---|---|
-| ![Deteksi HP](img/preview.jpg) | ![Bot Telegram](img/telegram_bot.jpg) |
+| ![Deteksi HP](img/preview.jpeg) | ![Bot Telegram](img/telegram_bot.jpeg) |
 
 ## 🛠 Fitur Utama
  * **Real-time Object Detection:** Menggunakan MediaPipe untuk mendeteksi gestur tangan dan posisi HP secara instan.
